@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react'
 import { dapInfo } from '@/lib/dap-info'
 import { SectionHeading } from './section-heading'
 
@@ -16,7 +17,23 @@ export function PracticalSection() {
           {dapInfo.praktisk.map((info) => (
             <div key={info.tittel} className="flex flex-col gap-2 border-t border-border pt-5">
               <dt className="font-serif text-2xl text-foreground">{info.tittel}</dt>
-              <dd className="leading-relaxed text-muted-foreground">{info.tekst}</dd>
+              <dd className="leading-relaxed text-muted-foreground">
+                {info.tekst}
+                {info.lenke && (
+                  <>
+                    <a
+                      href={info.lenke.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-accent underline underline-offset-4"
+                    >
+                      {info.lenke.tekst}
+                      <ArrowUpRight className="ml-1 inline size-4" aria-hidden="true" />
+                      <span className="sr-only"> (åpnes i ny fane)</span>
+                    </a>
+                  </>
+                )}
+              </dd>
             </div>
           ))}
         </dl>

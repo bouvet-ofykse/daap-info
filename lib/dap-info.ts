@@ -1,6 +1,4 @@
 
-export const ALBUM_URL = 'https://photos.icloud.com/shared/album/024E4jAfPXsMK6q51f8k2RNrA';
-
 export type ProgramPunkt = {
   tid: string
   tittel: string
@@ -19,6 +17,10 @@ export type Sted = {
 export type PraktiskInfo = {
   tittel: string
   tekst: string
+  lenke?: {
+    tekst: string
+    url: string
+  }
 }
 
 export type Fadder = {
@@ -90,7 +92,11 @@ export const dapInfo = {
     // },
     {
       tittel: 'Gaver',
-      tekst: 'Det viktigste er at dere kommer. Egen ønskelsite kommer. Ønsker dere å gi pengegaver, benytt vipps eller ta kontakt med oss for kontonummer.',
+      tekst: 'Ønsker dere å gi pengegaver, benytt Vipps eller ta kontakt med oss for kontonummer. Vi har opprettet en ønskeliste om noen ønsker å kjøpe gaver. ',
+      lenke: {
+        tekst: 'Se ønskelisten her',
+        url: 'https://onsk.no/lists/rld-rl1?sid=927vtjgfbg1156ml',
+      },
     },
     {
       tittel: 'Allergier',

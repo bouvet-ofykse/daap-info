@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-import { ALBUM_URL } from './lib/dap-info.ts'
+import { ALBUM_URL } from './lib/album.mjs'
 
 const nextConfig = {
   experimental: {

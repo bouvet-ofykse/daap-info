@@ -1,6 +1,6 @@
 import { ArrowUpRight, Camera } from 'lucide-react'
 import { SectionHeading } from './section-heading'
-import { ALBUM_URL } from '@/lib/dap-info'
+import { ALBUM_URL } from '@/lib/album.mjs'
 
 
 export default function PhotoUpload() {
