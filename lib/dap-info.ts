@@ -92,7 +92,7 @@ export const dapInfo = {
     // },
     {
       tittel: 'Gaver',
-      tekst: 'Ønsker dere å gi pengegaver, benytt Vipps eller ta kontakt med oss for kontonummer. Vi har opprettet en ønskeliste om noen ønsker å kjøpe gaver. ',
+      tekst: 'Vi har opprettet en ønskeliste om noen ønsker å kjøpe gaver. Ønsker dere å gi pengegaver, benytt Vipps eller ta kontakt med oss for kontonummer. ',
       lenke: {
         tekst: 'Se ønskelisten her',
         url: 'https://onsk.no/lists/rld-rl1?sid=927vtjgfbg1156ml',
